@@ -17,4 +17,7 @@ Many things you can do with componentDidMount. for example making a an API call.
  Invokes whenever component is removed from the DOM. forexample. You user react router and change the route then it will call this method.
 ## static getDerivedStateFromProps() --new
  it derived the state of the component from the props you're receiving.
+
+NOTE: You don't need to bind lifecycle methods as react do it for you.
+
  
